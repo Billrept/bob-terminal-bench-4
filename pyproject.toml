@@ -1,0 +1,14 @@
+[project]
+name = "bob-benchmark"
+version = "0.1.0"
+description = "IBM Bob Shell agent integration for Terminal-Bench 4.0"
+requires-python = ">=3.12"
+dependencies = [
+  "harbor==0.22.0",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = []

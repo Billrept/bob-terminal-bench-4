@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.vsix
+vm_ssh_key.vm
+.venv/
+__pycache__/
+.DS_Store
+/jobs/
+/vm-migration/
